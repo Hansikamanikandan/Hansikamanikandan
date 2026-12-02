@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EF93C4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF69B4"/>
+      <stop offset="1" stop-color="#EF93C4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="80" y="19" width="740" height="2" fill="url(#line)"/>
+  <g fill="#FFD98E" transform="translate(450,20)">
+    <path d="M0,-12 L3,-3 L12,0 L3,3 L0,12 L-3,3 L-12,0 L-3,-3 Z">
+      <animateTransform attributeName="transform" type="scale" values="0.7;1.15;0.7" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cx="400" cy="20" r="2" fill="#F8BBD0"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="500" cy="20" r="2" fill="#F8BBD0"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
