@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070416"/>
+      <stop offset="0.55" stop-color="#2a1245"/>
+      <stop offset="1" stop-color="#8a3c7a"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8BBD0"/>
+      <stop offset="0.5" stop-color="#FFE4F0"/>
+      <stop offset="1" stop-color="#FFD98E"/>
+    </linearGradient>
+    <radialGradient id="moonglow">
+      <stop offset="0" stop-color="#FFF3D6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FFF3D6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="320" rx="18" fill="url(#sky)"/>
+
+  <!-- twinkling stars -->
+  <g fill="#FFF3D6">
+    <circle cx="50" cy="40" r="1.5"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="130" cy="90" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="210" cy="35" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="75" r="1.2"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="30" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="95" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="45" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="100" r="1.2"><animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="30" r="1.5"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="25" cy="140" r="1.3"><animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- moon with halo -->
+  <circle cx="800" cy="70" r="70" fill="url(#moonglow)"/>
+  <circle cx="800" cy="70" r="26" fill="#FFF3D6" filter="url(#glow)"/>
+  <circle cx="810" cy="62" r="24" fill="#2a1245" opacity="0.0"/>
+
+  <!-- shooting stars -->
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <line x1="0" y1="0" x2="-40" y2="-14" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="500,30;300,100" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.3;1" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="0" x2="-40" y2="-14" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="200,20;40,80" dur="7s" begin="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.3;1" dur="7s" begin="2.5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- far hills -->
+  <path d="M0,320 L0,255 Q120,215 260,250 T520,245 T900,235 L900,320 Z" fill="#1a0d33"/>
+
+  <!-- castle on the hill -->
+  <g fill="#0b0620">
+    <rect x="640" y="190" width="90" height="70"/>
+    <rect x="628" y="170" width="26" height="90"/>
+    <rect x="716" y="165" width="26" height="95"/>
+    <rect x="672" y="150" width="30" height="110"/>
+    <polygon points="623,170 641,140 659,170"/>
+    <polygon points="711,165 729,132 747,165"/>
+    <polygon points="667,150 687,112 707,150"/>
+    <path d="M600,260 Q690,225 780,260 L780,320 L600,320 Z"/>
+  </g>
+  <!-- lit windows -->
+  <g fill="#FFD98E">
+    <rect x="684" y="168" width="6" height="10" rx="3"><animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/></rect>
+    <rect x="636" y="190" width="5" height="9" rx="2.5"><animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="725" y="185" width="5" height="9" rx="2.5"><animate attributeName="opacity" values="1;0.4;1" dur="3.6s" repeatCount="indefinite"/></rect>
+    <rect x="692" y="215" width="6" height="10" rx="3"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- foreground hill -->
+  <path d="M0,320 L0,285 Q200,250 420,282 T900,272 L900,320 Z" fill="#0b0620"/>
+
+  <!-- title -->
+  <text x="60" y="140" font-size="52" font-style="italic" fill="url(#title)" filter="url(#glow)">Hansika Manikandan</text>
+  <text x="62" y="178" font-size="19" fill="#E8D5F0" letter-spacing="1">CSE Undergrad  ·  Cloud Enthusiast  ·  DSA Learner</text>
+  <text x="62" y="208" font-size="16" font-style="italic" fill="#F8BBD0">Once upon a time, a girl began writing her own story in code…</text>
+
+  <!-- fireflies -->
+  <g fill="#FFD98E" filter="url(#glow)">
+    <circle r="2.5"><animateMotion dur="9s" repeatCount="indefinite" path="M100,250 Q160,210 220,245 T340,240"/><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle r="2"><animateMotion dur="11s" begin="1s" repeatCount="indefinite" path="M420,265 Q480,225 540,258 T660,250"/><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle r="2.5"><animateMotion dur="10s" begin="2s" repeatCount="indefinite" path="M250,280 Q310,240 370,272 T490,266"/><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle r="2"><animateMotion dur="12s" begin="3s" repeatCount="indefinite" path="M30,270 Q90,235 150,268 T270,262"/><animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle r="2.5"><animateMotion dur="9s" begin="4s" repeatCount="indefinite" path="M560,280 Q620,245 680,276 T800,268"/><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
