@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Welcome to my story" width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0b0620,50:5a2a5e,100:EF93C4&text=Hansika%20Manikandan&fontSize=46&fontColor=FFE4F0&fontAlignY=36&animation=fadeIn&desc=Once%20upon%20a%20time%2C%20a%20girl%20began%20writing%20her%20own%20story%20in%20code&descSize=17&descAlignY=58" />
+<img alt="Hansika's storybook" width="100%" src="./assets/hero.svg" />
 
 <h1>✨ Hey there, I'm Hansika ✨</h1>
 
@@ -20,7 +20,7 @@
 
 <br/>
 
-<p align="center">✦ ⋆ ✧ ⋆ ✦</p>
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
 
 <!-- ============ THE STORY SO FAR (animated journey) ============ -->
 
@@ -53,7 +53,7 @@
 </tr>
 </table>
 
-<p align="center">✦ ⋆ ✧ ⋆ ✦</p>
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
 
 <!-- ============ SPELLBOOK ============ -->
 
@@ -71,11 +71,14 @@
   <img src="https://skillicons.dev/icons?i=aws&perline=7" alt="In training" />
 </p>
 
-<p align="center">✦ ⋆ ✧ ⋆ ✦</p>
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
 
 <!-- ============ QUESTS ============ -->
 
-<h2 align="center">🏰 Quests Undertaken · Featured Projects</h2>
+<details open>
+<summary><b>🏰 Quests Undertaken · Featured Projects</b></summary>
+
+<br/>
 
 <table width="100%">
 <tr>
@@ -110,20 +113,39 @@ A sustainable purification concept combining natural filtration materials, a han
 </tr>
 </table>
 
-<p align="center">✦ ⋆ ✧ ⋆ ✦</p>
+<!--
+  PIN CARDS (optional): once your repos exist, replace REPO_NAME with the exact
+  repository name, then delete the comment markers around this block.
+
+<p align="center">
+  <a href="https://github.com/Hansikamanikandan/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansikamanikandan&repo=REPO_NAME&bg_color=0f0a24&border_color=EF93C4&title_color=F8BBD0&text_color=E8D5F0&icon_color=FF69B4&border_radius=14" alt="REPO_NAME" /></a>
+</p>
+-->
+
+</details>
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
 
 <!-- ============ TREASURES ============ -->
 
-<h2 align="center">👑 Treasures Earned · Achievements</h2>
+<details open>
+<summary><b>👑 Treasures Earned · Achievements</b></summary>
+
+<br/>
 
 - 🏆 **TechnoInnovate, 2nd Place:** ₹3,000 for the Spinal Neural Link project.
 - 🏅 **Vishwakarma Awards:** Selected for the implementation stage.
 - 🚀 **Smart India Hackathon (SIH):** Cleared the college internal round; awaiting final-round results.
 - 💡 Active in hackathons focused on innovation and real-world problem-solving.
 
+</details>
+
 <br/>
 
-<h2 align="center">🪄 Magic Powers · Beyond Coding</h2>
+<details open>
+<summary><b>🪄 Magic Powers · Beyond Coding</b></summary>
+
+<br/>
 
 <table align="center" width="100%">
 <tr>
@@ -156,7 +178,9 @@ Discussing ideas, presenting concepts and working with teams.
 </tr>
 </table>
 
-<p align="center">✦ ⋆ ✧ ⋆ ✦</p>
+</details>
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
 
 <!-- ============ SCROLLS OF PROGRESS ============ -->
 
@@ -181,6 +205,8 @@ Discussing ideas, presenting concepts and working with teams.
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hansikamanikandan&bg_color=0f0a24&color=F8BBD0&line=FF69B4&point=FFFFFF&area=true&area_color=EF93C4&hide_border=false&border_radius=14&title=Contribution%20Activity" alt="Activity Graph" />
 </p>
 
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
+
 <!-- ============ ENCHANTED FOREST ============ -->
 
 <h2 align="center">🐍 The Enchanted Forest · Contribution Snake</h2>
@@ -192,9 +218,13 @@ Discussing ideas, presenting concepts and working with teams.
     <img alt="Contribution snake" width="95%" src="https://raw.githubusercontent.com/Hansikamanikandan/Hansikamanikandan/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-<!-- Snake needs the Platane/snk workflow at .github/workflows/snake.yml (from the earlier version). Run it once from the Actions tab. -->
 
-<p align="center">✦ ⋆ ✧ ⋆ ✦</p>
+<!--
+  The snake needs the Platane/snk GitHub Action at .github/workflows/snake.yml.
+  Run it once from the Actions tab so the "output" branch gets created.
+-->
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt="" /></p>
 
 <!-- ============ SEND A RAVEN ============ -->
 
